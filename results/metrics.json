@@ -1,0 +1,12 @@
+{
+  "window": 24,
+  "best_epoch": 60,
+  "training_targets": 552,
+  "validation_targets": 192,
+  "test_targets": 192,
+  "test_mae": {
+    "Last hour": 2.6635997122193085,
+    "Same hour yesterday": 2.2481632040336454,
+    "RNN": 1.6766382591162208
+  }
+}
